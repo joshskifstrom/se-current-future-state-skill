@@ -1,0 +1,53 @@
+DEMO TRANSCRIPT (fictional). Northwind Clinics × Twilio: discovery call
+Recorded Dec 1, 2026 via Zoom, 22m
+
+Participants
+Twilio
+Riley Park, Solutions Engineer
+Morgan Hale, Account Executive
+
+Northwind Clinics
+Dana Cho, VP Patient Experience
+Sam Ortiz, Director of Engineering
+Priya Nair, Contact Center Manager
+
+Transcript
+
+0:40 | Dana
+We run 38 outpatient clinics. Our call center takes about 40,000 calls a month, and roughly 60 percent are appointment changes: reschedules, cancellations, confirming a time.
+
+1:25 | Priya
+Average hold time last quarter was just over six minutes. On Mondays it's worse. Patients hang up and then they no-show, and every no-show is an empty slot we can't refill.
+
+2:10 | Dana
+Our no-show rate is around 12 percent. Leadership wants that under 8 percent by the end of next year.
+
+3:05 | Sam
+Today it's an old IVR that only takes keypresses, and then everything goes to an agent queue. We send SMS reminders 48 hours out through another vendor, but if a patient replies "can I move it," nothing reads that reply. An agent has to call them back.
+
+4:30 | Riley
+So the reminder starts a conversation that nothing on your side can continue.
+
+4:40 | Priya
+Exactly. And my agents have no idea the patient already texted us when they call back.
+
+6:15 | Sam
+We'd want a voice agent that can reschedule against our scheduling API, and hand off to a person for anything clinical. We have the scheduling API already. We'd want to use our own LLM; we're on Azure OpenAI.
+
+8:00 | Dana
+Patients are older on average. If the bot sounds robotic or makes them repeat themselves, they'll just press zero.
+
+10:20 | Morgan
+What would make this a win in the first 90 days?
+
+10:35 | Dana
+Prove we can take reschedules off the queue without hurting satisfaction. If we can automate even a third of appointment changes, that's real agent time back.
+
+12:00 | Sam
+Security will ask about PHI. Recordings and transcripts have to stay in a HIPAA-eligible setup, and we need a BAA in place.
+
+14:30 | Riley
+Next steps: we'll draft a current and future state, and propose a small pilot on one clinic's line.
+
+14:50 | Dana
+Good. Send it before our planning meeting on the 15th.

@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "", "customer": "", "customer_short": "",
+    "eyebrow": "Current & future state",
+    "title": "", "subtitle": "",
+    "prepared_for": "", "prepared_by": "Twilio Solutions Engineering", "prepared_by_private": "",
+    "version": "1", "updated": "", "status": "Draft for discussion",
+    "summary_title": ""
+  },
+  "sources": [],
+  "changelog": [],
+  "insight": {"headline": "", "body": "", "src": []},
+  "exec_summary": {"lede": "", "situation": "", "src": [], "stakes": [], "top_pains": [], "recommendation": ""},
+  "metrics": [],
+  "heard_lede": "",
+  "stakeholders": [],
+  "quotes": [],
+  "current_state": {"title": "", "lede": "", "narrative": [], "diagram": "flowchart LR\n  A[\"TBC\"]\n  class A tbc", "caption": "", "observations": []},
+  "future_state": {"title": "", "lede": "", "narrative": [], "diagram": "flowchart LR\n  A[\"TBC\"]\n  class A tbc", "caption": "", "changes": []},
+  "journey": {"title": "", "lede": "", "stages": []},
+  "map_lede": "",
+  "pains": [],
+  "capabilities": [],
+  "value": {"title": "", "lede": "", "levers": [], "assumptions": []},
+  "roadmap_title": "", "roadmap_lede": "", "roadmap": [],
+  "next_lede": "", "next_steps": [],
+  "open_questions": [],
+  "expansion": [],
+  "account_notes": {}
+}
